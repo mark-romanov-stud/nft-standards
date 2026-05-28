@@ -1,0 +1,27 @@
+{
+  "name": "Soulbound Visit Card #1",
+  "description": "A non-transferable student visit card NFT.",
+  "image": "ipfs://bafyvisitcardimages/student-visit-card-1.png",
+  "attributes": [
+    {
+      "trait_type": "studentName",
+      "value": "Mark Romanov"
+    },
+    {
+      "trait_type": "studentID",
+      "value": "STU-2026-001"
+    },
+    {
+      "trait_type": "course",
+      "value": "Blockchain Engineering"
+    },
+    {
+      "trait_type": "year",
+      "value": "2026"
+    },
+    {
+      "trait_type": "soulbound",
+      "value": "true"
+    }
+  ]
+}
